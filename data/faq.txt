@@ -1,0 +1,8 @@
+Q: How do I track my order?
+A: Go to 'My Orders' and click 'Track'.
+
+Q: How to cancel my order?
+A: You can cancel before it is shipped via the order page.
+
+Q: What if my payment fails?
+A: Retry with a different method or contact support@ecom.com

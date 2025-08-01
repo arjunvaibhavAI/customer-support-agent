@@ -1,0 +1,11 @@
+langchain
+faiss-cpu
+groq
+ollama
+unstructured
+streamlit
+tqdm
+python-dotenv
+load_dotenv
+langchain-groq
+langchain-community
