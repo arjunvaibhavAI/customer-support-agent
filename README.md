@@ -1,41 +1,26 @@
-# E-Commerce Support Agent: Personalized AI Customer Assistant
+# AI-Powered Customer Support Agent
+A tech-enabled solution designed to enhance customer support efficiency and improve client satisfaction for service-based and e-commerce businesses.
 
-This project is an AI-powered customer support assistant for e-commerce platforms that:
+## Business Problem
+Customer support teams spend a significant amount of time handling repetitive queries related to policies, order status, and general information. This leads to:
+- Delayed response time for customers
+- Higher operational workload on support teams
+- Difficulty in scaling customer service as the business grows
 
-- Answers customer queries using a high-speed Groq LLM
-- Uses RAG (Retrieval-Augmented Generation) over internal FAQs and policies
-- Generates personalized support responses using company documents
+## Solution Approach
+To address this, I developed an AI-assisted support agent that can:
+- Learn from business-specific documents such as FAQs, return policies, and help manuals
+- Deliver instant, accurate responses to common customer queries
+- Operate 24/7 without additional cost per query
+- Reduce dependency on manual support for repetitive issues
 
----
+This helps customer support teams focus on more complex, high-value interactions — improving both efficiency and customer satisfaction. From a CRM and customer success perspective, this solution supports better engagement, faster resolution, and stronger customer experience.
 
-## Features
-
-- Ask free-form customer support questions
-- AI retrieves relevant information from:
-  - FAQs
-  - Return policy
-  - Shipping policy
-- Get a step-by-step personalized support guide
-- Built with Streamlit, Langchain, Groq, FAISS
-
----
-
-## Tech Stack
-
-- **Python + LangChain** for orchestration
-- **Streamlit** for UI
-- **FAISS** for local vector store
-- **Groq** (llama-3.3-70b-versatile LLM) for response generation
-- **Ollama** (TinyLlama) for embedding documents
+## Technology Used
+- Python & LangChain
+- Streamlit (for user interface)
+- FAISS Vector Store
+- Large Language Models (LLMs) for intelligent query handling
 
 ---
 
-## Installation
-
-```bash
-git clone https://github.com/yourusername/customer-support-agent.git
-cd customer-support-agent
-pip install -r requirements.txt
-cp .env.template .env  # or manually create a .env with your GROQ_API_KEY
-ollama run tinyllama
-streamlit run app.py
